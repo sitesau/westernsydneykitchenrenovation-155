@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1075,
+  "structure": "umbrella",
+  "slug": "westernsydneykitchenrenovation-155",
+  "project": "kitchen-renovations-western-sydney-how-to-choose-014fcb0f0268aa",
+  "parent_t1_ref": "westernsydneykitchenrenovation-013",
+  "node_role": "buffer",
+  "money_target": "westernsydneykitchenrenovation.com.au",
+  "primary_kw": "kitchen renovations western sydney how to choose",
+  "intended_url": "https://aumedia.neocities.org/kitchen-renovations-western-sydney-how-to-choose-014fcb0f0268aa/",
+  "tier": "T2",
+  "writeback_nonce": "075915fade24cb25",
+  "links": [
+    {
+      "target_url": "https://s3.ap-southeast-2.amazonaws.com/westernsydneykitchenrenovation-013/kitchen-renovations-western-sydney.html",
+      "anchor": "Kitchen Renovations Western Sydney: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
